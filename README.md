@@ -1,13 +1,38 @@
-## Hi there 👋
+Hi there! 👋 I'm Sakthi
 
-<!--
-**sakthi36378-bot/sakthi36378-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science and Business Systems (CSBS) Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
+👩‍💻 About Me
+
+- Interested in Software Development.
+- Learning Python Programming.
+- Improving my problem-solving skills.
+- Passionate about building real-world projects.
+
+🛠️ Technical Skills
+
+- Python
+- Java
+- SQL
+- HTML & CSS
+
+📚 Currently Learning
+
+- Data Structures and Algorithms
+- Python Development
+- Database Management
+
+🎯 Career Goal
+
+To become a skilled Software Developer and build innovative solutions.
+
+🤝 Connect With Me
+
+- GitHub: sakthi36378-bot
+
+Thanks for visiting my profile! 😊
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
